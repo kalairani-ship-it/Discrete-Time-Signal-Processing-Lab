@@ -90,3 +90,4 @@ disp("DFT Analysis of Audio Signal Completed Successfully.");
 <img width="680" height="496" alt="image" src="https://github.com/user-attachments/assets/db6ad253-bc2b-498a-87a8-e50e2d5f0676" />
 
 # RESULTS
+Thus, the DFT analysis of the audio signal was successfully performed using Scilab. The audio signal was read, transformed into the frequency domain using FFT, and its magnitude and phase spectra were obtained.
